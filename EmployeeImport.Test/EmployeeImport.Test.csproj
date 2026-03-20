@@ -26,4 +26,8 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Test CSV File %28Fixed%29\" />
+  </ItemGroup>
+
 </Project>
