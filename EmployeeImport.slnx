@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeImport.Test/EmployeeImport.Test.csproj" />
+  <Project Path="EmployeeImport.Web/EmployeeImport.Web.csproj" />
+</Solution>
